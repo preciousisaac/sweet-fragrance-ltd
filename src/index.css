@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 222 47% 11%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 43 55% 51%;
+    --radius: 0.5rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-slate-800 font-sans antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply w-full px-5 sm:px-8 lg:px-12 xl:px-16 2xl:px-20;
+  }
+
+  .content-max {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center bg-gold-500 text-navy-900 font-sans font-semibold text-sm uppercase tracking-wider px-8 py-3.5 rounded-md transition-all duration-200 hover:bg-gold-400 hover:shadow-md hover:-translate-y-0.5;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center bg-transparent border-[1.5px] border-navy-900 text-navy-900 font-sans font-semibold text-sm uppercase tracking-wider px-8 py-3.5 rounded-md transition-all duration-300 hover:bg-navy-900 hover:text-white;
+  }
+
+  .btn-secondary-dark {
+    @apply inline-flex items-center justify-center bg-transparent border-[1.5px] border-white text-white font-sans font-semibold text-sm uppercase tracking-wider px-8 py-3.5 rounded-md transition-all duration-300 hover:bg-white hover:text-navy-900;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-28;
+  }
+
+  .label-gold {
+    @apply text-gold-500 font-sans font-medium text-sm uppercase tracking-[0.1em];
+  }
+
+  .input-field {
+    @apply w-full bg-slate-50 border-[1.5px] border-slate-200 rounded-md px-4 py-3.5 text-[15px] font-sans text-slate-800 placeholder:text-slate-400 transition-all duration-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/10 focus:outline-none;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
