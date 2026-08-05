@@ -18,19 +18,19 @@ import { featuredVehicles, testimonials } from '../data';
 /* ─── HERO ─── */
 const heroSlides = [
   {
-    image: '/assets/hero-rental.jpg',
+    image: '/assets/images/the-hero-img.png',
     label: 'CAR RENTAL',
     heading: 'Reliable Vehicle Rental & Logistics Solutions',
     description: 'Professional transportation services for individuals, businesses, and organizations across Nigeria.',
   },
   {
-    image: '/assets/hero-logistics.jpg',
+    image: '/assets/images/new-img-20.jpg',
     label: 'LOGISTICS & DELIVERY',
     heading: 'Fast & Secure Delivery Services',
     description: 'From express parcels to bulk cargo — we deliver with precision, speed, and care.',
   },
   {
-    image: '/assets/hero-fleet.jpg',
+    image: '/assets/images/new-img1.jpg',
     label: 'PROFESSIONAL FLEET',
     heading: 'Your Journey Begins Here',
     description: 'A well-maintained fleet of sedans, SUVs, and commercial vehicles at your service.',
@@ -155,7 +155,7 @@ function AboutPreview() {
           <ScrollReveal direction="left">
             <div className="rounded-2xl overflow-hidden shadow-lg">
               <img
-                src="/assets/about-preview.jpg"
+                src="/assets/images/new-img17.png"
                 alt="SWEET FRAGRANCE LTD office"
                 className="w-full h-auto object-cover"
               />
@@ -392,7 +392,7 @@ function WhyChooseUs() {
           <ScrollReveal direction="left">
             <div className="rounded-2xl overflow-hidden shadow-xl">
               <img
-                src="/assets/why-choose.jpg"
+                src="/assets/images/new-img-21.png"
                 alt="Professional driver"
                 className="w-full h-auto object-cover"
               />
@@ -558,7 +558,7 @@ function Testimonials() {
             <SwiperSlide key={i}>
               <div className="bg-white rounded-xl p-8 shadow-md h-full border border-slate-100">
                 <Quote size={32} className="text-gold-500 mb-4" />
-                <p className="font-serif text-lg text-slate-700 italic leading-relaxed">"{t.quote}"</p>
+                <p className="font-serif text-lg text-slate-700 leading-relaxed">"{t.quote}"</p>
                 <div className="mt-6 pt-5 border-t border-slate-100">
                   <p className="font-sans font-semibold text-[15px] text-navy-900">{t.author}</p>
                   <p className="font-sans text-[13px] text-slate-500">{t.role}</p>

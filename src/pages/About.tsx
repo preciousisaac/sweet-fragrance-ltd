@@ -43,7 +43,7 @@ export default function About() {
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <ScrollReveal direction="left">
               <div className="rounded-2xl overflow-hidden shadow-lg">
-                <img src="/assets/about-story.jpg" alt="Our fleet yard" className="w-full h-auto object-cover" />
+                <img src="/assets/images/new-img19.png" alt="Our fleet yard" className="w-full h-auto object-cover" />
               </div>
             </ScrollReveal>
             <div>

@@ -187,7 +187,7 @@ export const servicesList = [
       'Flexible pickup and drop-off locations',
       'No hidden charges — transparent pricing',
     ],
-    image: '/assets/service-rental.jpg',
+    image: '/assets/images/new-img8.png',
   },
   {
     id: 'hiring',
@@ -200,7 +200,7 @@ export const servicesList = [
       'Wedding and special occasion packages',
       'Available for hourly, daily, or extended hire',
     ],
-    image: '/assets/service-hiring.jpg',
+    image: '/assets/images/new-img5.png',
   },
   {
     id: 'logistics',

@@ -44,7 +44,7 @@ export default function Services() {
                     </h2>
                     <p className="text-slate-600 text-base lg:text-lg leading-relaxed mt-5">
                       {service.description}
-                    </p>
+                    </p>  
                   </ScrollReveal>
                   <ScrollReveal delay={0.15}>
                     <ul className="mt-6 space-y-3">
